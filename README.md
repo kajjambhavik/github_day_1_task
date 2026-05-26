@@ -1,0 +1,7 @@
+Daily Task Management System
+
+Student Name:KAJJAM BHAVIK
+Student Email: 26c10141002@ds.study.iitm.ac.in
+
+This repository contains Git and GitHub practice tasks including commits,
+branching, merging, merge conflict resolution, and restore operations.
